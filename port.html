@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raju | Data Analyst</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+    scroll-behavior:smooth;
+}
+
+header{
+    position:fixed;
+    width:100%;
+    padding:20px 50px;
+    background:#0f172a;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero span{
+    color:#38bdf8;
+}
+
+.btn{
+    margin-top:20px;
+    padding:10px 25px;
+    background:#38bdf8;
+    color:black;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+section{
+    padding:80px 100px;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    margin-top: 20px;
+}
+.Skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:20px;
+    margin-top:20px;
+}
+.Education-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#1e293b;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>NR</h2>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#Technical Skills">Technical Skills</a>
+        <a href="#Education">Education</a>
+        <a href="#contact">Contact</a>
+        
+    </nav>
+</header>
+
+<div class="hero">
+    <h1>Hello, I'm <span>Raju</span></h1>
+    <p>Data Analyst | AI-ML Graduate</p>
+    <a href="#projects" class="btn">View My Work</a>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Computer Science graduate specializing in AI/ML with hands-on internship experience. Skilled in developing data-driven solutions and deploying scalable applications.</p>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+        <div class="card">
+            <h3>Disease Prediction</h3>
+            <p>Developed a machine learning-based disease prediction model using Python and Scikit-learn, achieving over 95% accuracy. The 
+project involved data cleaning, feature engineering, and training supervised learning algorithms to classify patient conditions. 
+Demonstrated strong skills in model evaluation and healthcare data analysis.  </p>
+        </div>
+
+        <div class="card">
+            <h3>Pothole Detection</h3>
+            <p>Road resilience revolutionized infrastructure with YOLO by leveraging real- me object detection to identify road damages with over 
+92% accuracy. The model enabled automated assessment of cracks, potholes, and obstructions, significantly reducing manual 
+inspection effort and enhancing infrastructure maintenance efficiency. </p>
+        </div>
+
+        <div class="card">
+            <h3>South Africa Cricket Analysis Dashboard</h3>
+            <p>To analyize the players statistics and performance and presenting in the different visualisation to understand easily how many they won and loss the matches, who scored more runs in the overall innings what is the percentage of winning rate among the different countries are analyized by using the power bi and shown as dashboard</p>
+        </div>
+    </div>
+</section>
+
+<section id="Skills">
+    <h3>Technical Skills</h3>
+
+    <div class="Skills-container">
+
+        <div class="card">
+            <h3>Programming Skills</h3>
+            <ul>
+                <li>C</li>
+                <li>Python</li>
+                <li>SQL</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Machine Learning Frameworks</h3>
+            <ul>
+                <li>Sci-kit</li>
+                <li>Pandas</li>
+                <li>Seaborn</li>
+                <li>Pytorch</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Deployment and cloud</h3>
+            <ul>
+                <li>AWS</li>
+                <li>Docker</li>
+                <li>Fastapi</li>
+                <li>Heroku</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Development tools</h3>
+            <ul>
+                <li>Git</li>
+                <li>Jupyter</li>
+                <li>VS Code</li>
+                <li>Power BI</li>
+            </ul>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="Education">
+    <h2>Education</h2>
+
+    <div class="Education-container">
+        <div class="card">
+            <h3>B.Tech - CSE (AI & ML)</h3>
+            <p>Vaagdevi Engineering College</p>
+            <p>2020 - 2025</p>
+            <p>CGPA: 6.5</p>
+        </div>
+
+        <div class="card">
+            <h3>Intermediate (MPC)</h3>
+            <p>XYZ Junior College</p>
+            <p>2019 - 2021</p>
+            <p>Percentage: 89%</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Phn No: 6304787483</p>
+    <p>Email: rajukumarnaredla5@gmail.com</p>
+    <p>LinkedIn: your-link</p>
+</section>
+
+<footer>
+    <p>© 2026 Raju | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
